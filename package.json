@@ -1,0 +1,14 @@
+{
+  "name": "ecco-atx",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @ecco/server\" \"npm run dev -w @ecco/client\"",
+    "build": "npm run build -w @ecco/shared && npm run build -w @ecco/server && npm run build -w @ecco/client",
+    "seed": "npm run seed -w @ecco/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "typescript": "^5.5.0"
+  }
+}
