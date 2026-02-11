@@ -12,6 +12,11 @@ data/
 
 # Environment
 .env
+.env.*
+!.env.example
+
+# Local AI/tooling metadata
+.claude/
 
 # OS
 .DS_Store
